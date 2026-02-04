@@ -1,0 +1,291 @@
+\chapter{Question 4: Boundary-Value Problem}
+
+\section{i)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the following equation:
+
+    \begin{equation}
+        y''+4\,y=3,~y'(0) = 0,~y\left(\dfrac{\pi}{2}\right)=0.
+    \end{equation}
+
+    \item \textbf{Solution}: The characteristic equation is
+
+    \begin{equation}
+        \lambda^2+4 = 0,
+    \end{equation}
+
+    which yields $\lambda_{1,2}=\pm 2\,\mathrm{j}$, which, by using an exponential approach, leads to the homogenous solution $y_\mathrm{h}$
+
+    \begin{equation}
+        y_\mathrm{h} = c_1\,\mathrm{e}^{2\,\mathrm{j}\,x} + c_2\,\mathrm{e}^{-2\,\mathrm{j}\,x}.
+    \end{equation}
+
+    By using Euler's equations, this solution can be converted into the following form:
+
+    \begin{equation}
+        y_\mathrm{h} = c_1\,\cos{(2\,x)}+c_2\,\sin{(2\,x)}.
+    \end{equation}
+
+    The particular solution $y_\mathrm{p}$ is a constant function of the value $a$, which is evaluated by substituting into the original equation:
+
+    \begin{equation}
+        y_\mathrm{p} = a,~y'_\mathrm{p} = 0,~y''_\mathrm{p} = 0,
+    \end{equation}
+    \begin{equation*}
+        0+4\,a=3 \Rightarrow a = \dfrac{3}{4}.
+    \end{equation*}
+
+    The general solution $y_\mathrm{g}$ of the differential equation therefore becomes
+
+    \begin{equation}
+        y_\mathrm{g} = c_1\,\cos{(2\,x)}+c_2\,\sin{(2\,x)} + \dfrac{3}{4}.
+    \end{equation}
+
+    Using the boundary conditions, values for $c_1$ and $c_2$ can be evaluated:
+
+    \begin{equation}
+        y\left(\dfrac{\pi}{2}\right) = c_1 \,\cos{(\pi)}+c_2\,\sin{(\pi)}+\dfrac{3}{4}=0 \Rightarrow c_1 = \dfrac{3}{4},
+    \end{equation}
+    \begin{equation*}
+        y'(0) = -c_1\,\sin{(0)}+c_2\,\cos{(0)}=0 \Rightarrow c_2 = 0.
+    \end{equation*}
+
+    The specific solution $y_\mathrm{s}$ therefore becomes
+
+    \begin{equation}
+        y_\mathrm{s} = \dfrac{3}{4}\,\cos{(2\,x)} + \dfrac{3}{4}.
+    \end{equation}
+   
+    
+\end{itemize}
+
+
+
+
+\section{ii)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the following equation:
+
+    \begin{equation}
+        x^2\,y''-3\,x\,y'+3\,y=24\,x^5,~y(1)=0,~y(2)=0.
+    \end{equation}
+
+    \item \textbf{Solution}: Using Euler-Cauchy, the homogenous solution $y_\mathrm{h}$ is of type
+
+    \begin{equation}
+        y_\mathrm{h} = x^m,
+    \end{equation}
+    \begin{equation*}
+        y_\mathrm{h}' = m\,\dfrac{x^m}{x},
+    \end{equation*}
+    \begin{equation*}
+        y_\mathrm{h}''=m\,(m-1)\,\dfrac{x^m}{x^2}.
+    \end{equation*}
+
+    Substituting into the original equation yields
+
+    \begin{equation}
+        x^2\,m\,(m-1)\,\dfrac{x^m}{x^2}-3\,x\,m\,\dfrac{x^m}{m}+3\,x^m = m\,(m-1)\,x^m-3\,m\,x^m+3\,x^m = 0
+    \end{equation}
+
+    which, when solved, leads to $m_{1,2} = \{1, 3\}$, which leads to the homogenous solution $y_\mathrm{h}$
+
+    \begin{equation}
+        y_\mathrm{h} = c_1\,x^3+c_2\,x^1.
+    \end{equation}
+
+    Because the non-homogeneous part is of 5\textsuperscript{th} degree, normally, a polynomial of the same degree with 6 coefficients would be used to calculate the particular solution. But looking at the left side reveals that the 5\textsuperscript{th} degree term suffices:
+
+    \begin{equation}
+        y_\mathrm{p} = a\,x^5,
+    \end{equation}
+    \begin{equation*}
+        y_\mathrm{p}'=5\,a\,x^4,
+    \end{equation*}
+    \begin{equation*}
+        y_\mathrm{p}'' = 20\,a\,x^3.
+    \end{equation*}
+
+    Substituting into the original equation yields
+
+    \begin{equation}
+        x^2\,(20\,a\,x^3)-3\,x\,(5\,a\,x^4)+3\,(a\,x^5)=24\,x^5,
+    \end{equation}
+
+    which leads to the calculation of $a=3$, meaning the particular solution $y_\mathrm{p}$ is
+
+    \begin{equation}
+        y_\mathrm{p} = 3\,x^5.
+    \end{equation}
+
+    This means that the general solution $y_\mathrm{g}$ of the DE becomes
+
+    \begin{equation}
+        y_\mathrm{g} = c_1\,x^3+c_2\,x^1+3\,x^5.
+    \end{equation}
+
+    Using the boundary conditions, values for $c_1$ and $c_2$ can be evaluated:
+
+    \begin{equation}
+        y(1) = c_1+c_2+3 = 0,
+    \end{equation}
+    \begin{equation*}
+        y(2) = 8\,c_1+2\,c_2+96 = 0,
+    \end{equation*}
+    \begin{equation*}
+        \Rightarrow c_1=-15,
+    \end{equation*}
+    \begin{equation*}
+        \Rightarrow c_2 = 12.
+    \end{equation*}
+
+    The specific solution $y_\mathrm{s}$ therefore becomes
+
+    \begin{equation}
+        y_\mathrm{s} = -15\,x^3+12\,x^1+3\,x^5.
+    \end{equation}
+
+\end{itemize}
+
+
+
+\section{iii)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the following equation:
+
+    \begin{equation}
+        y''-3\,y'+2\,y=\mathrm{e}^{-4\,t},~y(0)=1,~y'(0)=5.
+    \end{equation}
+
+    \item \textbf{Solution}: The characteristic equation is
+
+    \begin{equation}
+        \lambda^2-3\,\lambda+2 = 0,
+    \end{equation}
+
+    which yields $\lambda_{1,2}=\{2,1\}$, which, by using an exponential approach, leads to the homogenous solution $y_\mathrm{h}$
+
+    \begin{equation}
+        y_\mathrm{h} = c_1\,\mathrm{e}^{t} + c_2\,\mathrm{e}^{2\,t}.
+    \end{equation}
+
+    The particular solution $y_\mathrm{p}$ has to be of the form
+
+     \begin{equation}
+         y_\mathrm{p} = a\,\mathrm{e}^{-4\,t},
+     \end{equation}
+     \begin{equation*}
+         y_\mathrm{p}' = -4\,a\,\mathrm{e}^{-4\,t},
+     \end{equation*}
+     \begin{equation*}
+         y_\mathrm{p}''= -16\,a\,\mathrm{e}^{-4\,t}.
+     \end{equation*}
+
+    Substituting into the original equation yields
+
+    \begin{equation}
+        16\,a\,\mathrm{e}^{-4\,t}-3\,(-4\,a\,\mathrm{e}^{-4\,t})+2\,a\,\mathrm{e}^{-4\,t}=\mathrm{e}^{-4\,t},
+    \end{equation}
+
+    which leads to the calculation of $a=\dfrac{1}{30}$, meaning the particular solution $y_\mathrm{p}$ is
+
+    \begin{equation}
+        y_\mathrm{p} = \dfrac{\mathrm{e}^{-4\,t}}{30}.
+    \end{equation}.
+
+    This means that the general solution $y_\mathrm{g}$ of the DE becomes
+
+    \begin{equation}
+       y_\mathrm{g} = c_1\,\mathrm{e}^{t} + c_2\,\mathrm{e}^{2\,t} + \dfrac{\mathrm{e}^{-4\,t}}{30}.
+    \end{equation}
+     
+    Using the boundary conditions, values for $c_1$ and $c_2$ can be evaluated:
+
+    \begin{equation}
+        y(0)=c_1+c_2+\dfrac{1}{30} = 1,
+    \end{equation}
+    \begin{equation*}
+        y'(0)=c_1+2\,c_2-\dfrac{4}{30}=5,
+    \end{equation*}
+    \begin{equation*}
+        \Rightarrow c_1=-\dfrac{16}{5},
+    \end{equation*}
+    \begin{equation*}
+        \Rightarrow c_2 = \dfrac{25}{6}.
+    \end{equation*}
+
+    The specific solution $y_\mathrm{s}$ therefore becomes
+
+    \begin{equation}
+        y_\mathrm{s} = -\dfrac{-16}{5}\,\mathrm{e}^{t} + \dfrac{25}{6}\,\mathrm{e}^{2\,t} + \dfrac{\mathrm{e}^{-4\,t}}{30}.
+    \end{equation}
+    
+\end{itemize}
+
+
+
+\section{iv)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the following equation:
+
+    \begin{equation}
+        \dfrac{\mathrm{d}y}{\mathrm{d}t}+3\,y=13\,\sin{(2\,t)},~y(0)=6.
+    \end{equation}
+
+    \item \textbf{Solution}: Parts of the given equation can also be defined as functions $p(t)$ and $q(t)$
+
+    \begin{equation}
+        \dfrac{\mathrm{d}y}{\mathrm{d}t}\underbrace{+3}_{p(t)}\,y=\underbrace{13\,\sin{(2\,t)}}_{q(t)}.
+    \end{equation}
+    
+    The solution can be calculated by
+
+    \begin{equation}
+        y=\dfrac{1}{I(t)}\,\int I(t)\,q(t)\,\mathrm{d}t,~I(t)=\mathrm{e}^{\int p(t)\,\mathrm{d}t}.
+        \label{q4_iv_form_de}
+    \end{equation}
+
+    The integration factor $I(t)$ becomes
+
+    \begin{equation}
+        I(t)=\mathrm{e}^{\int p(t)\,\mathrm{d}t} = \mathrm{e^{3\,t}}.
+    \end{equation}
+
+    The most difficult task in this example is finding the solution of the integral $\int \mathrm{e}^{3\,t}\,13\,\sin{(2\,t)}\,\mathrm{d}t$, which is done using partial integration:
+
+    \begin{equation}
+        \begin{split}
+            \int \mathrm{e}^{3\,t}\,13\,\sin{(2\,t)}\,\mathrm{d}t &= \dfrac{13}{3}\,\sin{(2\,t)}\,\mathrm{e}^{3\,t}-\dfrac{2}{3}\,\int 13\,\cos{(2\,t)}\,\mathrm{e}^{2\,t}\,\mathrm{d}t
+            \\ &= \dfrac{13}{3}\,\sin{(2\,t)}\,\mathrm{e}^{3\,t} - \dfrac{2}{3}\,\left(13\,\cos{(2\,t)}\,\dfrac{1}{3}\,\mathrm{e}^{3\,t} -\int -26\,\sin{(2\,t)\,\dfrac{1}{3}\,\mathrm{e}^{2\,t}}\,\mathrm{d}t\right) \\
+            &= \dfrac{13}{3}\,\sin{(2\,t)}\,\mathrm{e}^{3\,t}-\dfrac{26}{9}\,\cos{(2\,t)}\,\mathrm{e}^{3\,t}-\dfrac{4}{9}\,\int 13\,\sin{(2\,t)}\,\mathrm{e}^{3\,t}\,\mathrm{d}t \\
+            &= \dfrac{\dfrac{13}{3}\,\sin{(2\,t)}\,\mathrm{e}^{3\,t}-\dfrac{26}{9}\,\cos{(2\,t)\,\mathrm{e}^{3\,t}}}{1+\dfrac{4}{9}} \\
+            &= 3\,\sin{(2\,t)\,\mathrm{e}^{3\,t}}-2\,\cos{(2\,t)}\,\mathrm{e}^{3\,t}+c.
+        \end{split}
+    \end{equation}
+
+    Substituting into equation \eqref{q4_iv_form_de} yields
+
+    \begin{equation}
+        \begin{split}
+            y&=\dfrac{1}{\mathrm{e}^{3\,t}}\,(3\,\sin{(2\,t)\,\mathrm{e}^{3\,t}}-2\,\cos{(2\,t)}\,\mathrm{e}^{3\,t}+c) \\
+            &= 3\,\sin{(2\,t)}-2\,\cos{(2\,t)}+c\,\mathrm{e}^{-3\,t}.
+        \end{split}
+    \end{equation}
+
+    Using the initial value, the constant $c$ can also be calculated:
+
+    \begin{equation}
+        y(0) = 3\,\sin{(0)}-2\,\cos{(0)}+c\,\mathrm{e}^0=6 \Rightarrow c= 8.
+    \end{equation}
+
+    Therefore, the specific solution $y_\mathrm{s}$ becomes
+
+    \begin{equation}
+        y_\mathrm{s} = 3\,\sin{(2\,t)}-2\,\cos{(2\,t)}+8\,\mathrm{e}^{-3\,t}.
+    \end{equation}
+    
+\end{itemize}

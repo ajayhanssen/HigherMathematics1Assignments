@@ -1,0 +1,48 @@
+\chapter{Question 1: Solving a separable DE}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the differential equation:
+
+    \begin{equation}
+        (1+x)\,\mathrm{d}y-y\,\mathrm{d}x = 0.
+        \label{q1_eq_task1}
+    \end{equation}
+
+    \item \textbf{Solution}: Separation of the variables of the given task in equation \eqref{q1_eq_task1} yields equation \eqref{q1_eq_variables_separated}:
+    
+    \begin{equation}
+        \dfrac{\mathrm{d}y}{y}=\dfrac{\mathrm{d}x}{x+1}.
+        \label{q1_eq_variables_separated}
+    \end{equation}
+
+    Integration the left side of the equation yields
+
+    \begin{equation}
+        \int \dfrac{\mathrm{d}y}{y} = \ln{|y|}.
+        \label{q1_eq_left_side_integral}
+    \end{equation}
+
+    Integrating the right side is done by substituting the term $(x+1)$ with $u$, yielding
+
+    \begin{equation}
+        \int \dfrac{\mathrm{d}x}{x+1} = \int \dfrac{\mathrm{d}u}{(u)} = \ln{|u|} = \ln{|x+1|} + c,
+        \label{q1_eq_right_side_integral}
+    \end{equation}
+
+    where $c$ is the integration constant. The resulting equation is
+
+    \begin{equation}
+        \ln{|y|} = \ln{|x+1|} + c.
+        \label{q1_eq_integrated_sides_equal}
+    \end{equation}
+
+    By taking the exponent and converting the constant $c$, the final solution becomes
+
+    \begin{equation}
+        y = (x+1)\, c.
+    \end{equation}
+\end{itemize}
+
+
+
+

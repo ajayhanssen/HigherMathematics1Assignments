@@ -1,0 +1,129 @@
+\chapter{Question 2: An initial value problem}
+
+\section{i)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the initial value problem:
+
+    \begin{equation}
+        \cos{(x)}\,(\mathrm{e}^{2\, y} - y)\,\dfrac{\mathrm{d}y}{\mathrm{d}x} = \mathrm{e}^y\,\sin{(2\, x)},~y(0) = 0.
+        \label{q2_eq_task1}
+    \end{equation}
+
+    \item \textbf{Solution}: Separation of the variables yields
+
+    \begin{equation}
+        \dfrac{\sin{(2\,x)}}{\cos{(x)}}\,\mathrm{d}x = \dfrac{(\mathrm{e}^{2\,y}-y)}{\mathrm{e}^{y}}\,\mathrm{d}y.
+        \label{q2_i_eq_vars_sep}
+    \end{equation}
+
+    Integrating the left side of the equation by using the identity $\sin{(2\,x)}=2\,\sin{(x)}\,\cos{(x)}$ leads to
+
+    \begin{equation}
+        \int \dfrac{\sin{(2\,x)}}{\cos{(x)}}\,\mathrm{d}x =\int \dfrac{2\,\sin{(x)}\,\cos{(x)}}{\cos{(x)}}\,\mathrm{d}x = -2\,\cos{(x)}+c.
+    \end{equation}
+
+    Integrating the right side of equation \eqref{q2_i_eq_vars_sep} is done by first separating the term into two parts and using partial integration to receive
+
+    \begin{equation}
+        \int \dfrac{\mathrm{e}^{2\,y}-y}{\mathrm{e}^y}\,\mathrm{d}y = \int \mathrm{e}^y-y\,\mathrm{e}^{-y}\,\mathrm{d}y = \mathrm{e}^y+\mathrm{e}^{-y}\,(1+y).
+    \end{equation}
+
+    This means that the general solution of the differential equation becomes
+
+    \begin{equation}
+        -2\,\cos{(x)}+c = \mathrm{e}^y+\mathrm{e}^{-y}\,(1+y).
+        \label{q2_i_eq_generalsol}
+    \end{equation}
+
+    Using the initial condition $y(0) = 0$, and substituting into equation \eqref{q2_i_eq_generalsol}, we can calculate the constant $c$ with
+
+    \begin{equation}
+        -2\,\cos{(0)+c} = \mathrm{e}^0+\mathrm{e}^0\,(1+0) \Rightarrow c=4.
+    \end{equation}
+
+    This means that the final implicit solution is given by
+
+    \begin{equation}
+        -2\,\cos{(x)}+4 = \mathrm{e}^y+\mathrm{e}^{-y}\,(1+y).
+        \label{q2_i_eq_generalsol}
+    \end{equation}
+    
+\end{itemize}
+
+
+\section{ii)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the initial value problem:
+
+    \begin{equation}
+        \dfrac{\mathrm{d}y}{\mathrm{d}x}=\dfrac{x\,y^2-\cos{(x)}\,\sin{(x)}}{y\,(1-x^2)}.
+        \label{q2_eq_task2}
+    \end{equation}
+
+    \item \textbf{Solution}: Equation \eqref{q2_eq_task2} can also be written as
+
+    \begin{equation}
+        \underbrace{y\,(1-x^2)}_{M(x,y)}\,\mathrm{d}y \underbrace{- x\,y^2+\cos{(x)}\,\sin{(x)}}_{N(x,y)}\,\mathrm{d}x=0.
+    \end{equation}
+
+    The next step is to check for exactness, which is given by
+
+    \begin{equation}
+        \dfrac{\partial M(x,y)}{\partial x} \overset{!}{=}  \dfrac{\partial N(x,y)}{\partial y} \Rightarrow -2\,x\,y = -2\,x\,y~\checkmark .
+    \end{equation}
+
+    Therefore, there exists a function $u(x,y)$ for which
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial y}=M(x,y),~\dfrac{\partial u(x,y)}{\partial x}=N(x,y)
+    \end{equation}
+
+    is true. Using one of these conditions leads to
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial y} = M(x,y) = y\,(1-x^2).
+    \end{equation}
+
+    Integrating this equation yields 
+
+    \begin{equation}
+        u(x,y) = \int M(x,y)\,\mathrm{d}y = \int y\,(1-x^2)\,\mathrm{d}y = \dfrac{1}{2}\,(1-x^2)\,y^2 +k(x).
+    \end{equation}
+
+    Partially differentiating this term by $x$ and substituting $N(x,y)$ from above leads to 
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial x} = -x\,y^2+k'(x) = - x\,y^2+\cos{(x)}\,\sin{(x)}.
+    \end{equation}
+
+    Therefore, 
+
+    \begin{equation}
+        k'(x) = \cos{(x)}\,\sin{(x)} \Rightarrow k(x) = -\dfrac{1}{2}\,\cos^2{(x)}.
+    \end{equation}
+
+    As $u(x,y)$ is equal to a constant $c$, substituting leads to the general solution
+
+    \begin{equation}
+        u(x,y) = \dfrac{1}{2}\,(1-x^2)\,y^2 - \dfrac{1}{2}\,\cos^2{(x)} = c \Rightarrow y(x) = \sqrt{\dfrac{c+\cos^2{(x)}}{(1-x^2)}}.
+    \end{equation}
+
+    Using the given initial value, the constant $c$ can be calculated with
+
+    \begin{equation}
+        y(0) = \sqrt{\dfrac{c+\cos^2{(0)}}{1}} = \sqrt{c+1}=2 \Rightarrow c = 3.
+    \end{equation}
+
+    This means that the specific solution of the differential equation $y_s$ is
+
+    \begin{equation}
+        y_s(x) = \sqrt{\dfrac{3+\cos^2{(x)}}{(1-x^2)}}.
+    \end{equation}
+    
+\end{itemize}
+
+
+
+

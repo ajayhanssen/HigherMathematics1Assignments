@@ -1,0 +1,129 @@
+\chapter{Question 3: Solving an exact DE}
+
+\section{i)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the following equation:
+
+    \begin{equation}
+        2\,x\,y\,\mathrm{d}x + (x^2-1)\,\mathrm{d}y=0.
+        \label{q3_eq_task}
+    \end{equation}
+
+    \item \textbf{Solution}: Parts of the given equation can also be defined as functions $M(x,y)$ and $N(x,y)$:
+
+    \begin{equation}
+        \underbrace{2\,x\,y}_{M(x,y)}\,\mathrm{d}x + \underbrace{(x^2-1)}_{N(x,y)}\,\mathrm{d}y=0.
+        \label{q3_eq_variables_separated}
+    \end{equation}
+
+    The next step is to check for exactness, which is given by
+
+    \begin{equation}
+        \dfrac{\partial M(x,y)}{\partial y} \overset{!}{=}  \dfrac{\partial N(x,y)}{\partial x} \Rightarrow 2\,x = 2\,x~\checkmark.
+    \end{equation}
+
+    Therefore, there exists a function $u(x,y)$ for which
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial x}=M(x,y),~\dfrac{\partial u(x,y)}{\partial y}=N(x,y)
+    \end{equation}
+
+    is true. Using one of these conditions leads to
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial x} = M(x,y) = 2\,x\,y.
+    \end{equation}
+
+    Integrating this equation yields 
+
+    \begin{equation}
+        u(x,y) = \int M(x,y)\,\mathrm{d}x = \int 2\,x\,y\,\mathrm{d}x = y\,x^2 + k(y).
+    \end{equation}
+
+    Partially differentiating this term by $y$ and substituting $N(x,y)$ from above leads to 
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial y} = x^2+k'(y) = x^2-1.
+    \end{equation}
+
+    Therefore, 
+
+    \begin{equation}
+        k'(y) = -1 \Rightarrow k(y) = -y.
+    \end{equation}
+
+    As $u(x,y)$ is equal to a constant $c$, substituting leads to the general solution
+
+    \begin{equation}
+        u(x,y) = y\,x^2 - y = c \Rightarrow y(x) = \dfrac{c}{x^2-1}.
+    \end{equation}    
+    
+\end{itemize}
+
+
+
+
+\section{ii)}
+
+\begin{itemize}
+    \item \textbf{Task}: Solve the following equation:
+
+    \begin{equation}
+        (\mathrm{e}^{2\,y}-y\,\cos{(x\,y)}\,\mathrm{d}x + (2\,x\,\mathrm{e}^{2\,y}-x\,\cos{(x\,y)}+2\,y)\,\mathrm{d}y=0.
+    \end{equation}
+
+        \item \textbf{Solution}: Again, parts of the given equation can also be defined as functions $M(x,y)$ and $N(x,y)$:
+
+    \begin{equation}
+        \underbrace{(\mathrm{e}^{2\,y}-y\,\cos{(x\,y)})}_{M(x,y)}\,\mathrm{d}x + \underbrace{(2\,x\,\mathrm{e}^{2\,y}-x\,\cos{(x\,y)}+2\,y)}_{N(x,y)}\,\mathrm{d}y=0.
+        \label{q3_eq_variables_separated}
+    \end{equation}
+
+    The next step is to check for exactness, which is given by
+
+    \begin{equation}
+        \dfrac{\partial M(x,y)}{\partial y} \overset{!}{=}  \dfrac{\partial N(x,y)}{\partial x} \Rightarrow 2\,\mathrm{e}^{2\,y}-(\cos{(x\,y)-x\,y\,\sin{(x\,y)}}) ~\checkmark.
+    \end{equation}
+
+    Therefore, like above, there exists a function $u(x,y)$ for which
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial x}=M(x,y),~\dfrac{\partial u(x,y)}{\partial y}=N(x,y)
+    \end{equation}
+
+    is true. Using one of these conditions leads to
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial x} = M(x,y) = \mathrm{e}^{2\,y}-y\,\cos{(x\,y)}.
+    \end{equation}
+
+    Integrating this equation yields 
+
+    \begin{equation}
+        u(x,y) = \int M(x,y)\,\mathrm{d}x = \int \mathrm{e}^{2\,y}-y\,\cos{(x\,y)}\,\mathrm{d}x = \mathrm{e}^{2\,y}\,x-\sin{(x\,y)} + k(y).
+    \end{equation}
+
+    Partially differentiating this term by $y$ and substituting $N(x,y)$ from above leads to 
+
+    \begin{equation}
+        \dfrac{\partial u(x,y)}{\partial y} = \cancel{2\,x\,\mathrm{e}^{2\,y}}\cancel{-x\,\cos{(x\,y)}} +k'(y) = \cancel{2\,x\,\mathrm{e}^{2\,y}}\cancel{-x\,\cos{(x\,y)}} + 2\,y.
+    \end{equation}
+
+    Therefore, 
+
+    \begin{equation}
+        k'(y) = 2\,y \Rightarrow k(y) = y^2.
+    \end{equation}
+
+    As $u(x,y)$ is equal to a constant $c$, substituting leads to the general implicit solution
+
+    \begin{equation}
+        u(x,y) = \mathrm{e}^{2\,y}\,x-\sin{(x\,y)}+y^2 = c.
+    \end{equation}
+    
+\end{itemize}
+
+
+
+

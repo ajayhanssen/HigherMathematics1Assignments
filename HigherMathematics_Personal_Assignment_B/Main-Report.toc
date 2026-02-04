@@ -1,0 +1,14 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{\numberline {1}Question 1: Inverse of a matrix}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}i)}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}ii)}{1}{section.1.2}%
+\contentsline {chapter}{\numberline {2}Question 2: Eigenvalues and Eigenvectors}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}i)}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}ii)}{4}{section.2.2}%
+\contentsline {section}{\numberline {2.3}iii)}{5}{section.2.3}%
+\contentsline {chapter}{\numberline {3}Question 3: Curvature of a Twisted Cubic}{7}{chapter.3}%
+\contentsline {chapter}{\numberline {4}Question 4: Flux through a surface}{9}{chapter.4}%
+\contentsline {section}{\numberline {4.1}i)}{9}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Question 5: Verification of Stoke's theorem}{10}{chapter.5}%
+\contentsline {section}{\numberline {5.1}i)}{10}{section.5.1}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
