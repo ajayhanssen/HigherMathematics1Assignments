@@ -67,7 +67,7 @@
     \equal{\KEY@COLUMNTYPE}{one}
   }{
     \LoadClass[
-    chapterprefix = true,
+    chapterprefix = false,
     DIV           = 22,
     paper         = A4,
     fontsize      = 10,
@@ -241,8 +241,8 @@ gemeinfrei.
 
 \newcommand{\TableOfContents}{
   \tableofcontents
-  \listoffigures
-  \listoftables
+  %\listoffigures
+  %\listoftables
   % 
   \clearpage
   \pagenumbering{arabic}
