@@ -465,8 +465,8 @@ autooneside  = false
 
 \newcommand{\TableOfContents}{
   \tableofcontents
-  \listoffigures
-  \listoftables
+  %\listoffigures
+  %\listoftables
   % 
   \clearpage
   \pagenumbering{arabic}
@@ -686,6 +686,7 @@ autooneside  = false
 \RequirePackage{pgfplots}
 
 \usepackage[font=small,labelfont=bf]{caption}
+\usepackage{svg}
 
 % mathematische Symbole
 \usepackage{amsmath,amssymb,amsfonts,amstext}
