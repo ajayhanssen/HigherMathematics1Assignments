@@ -1,0 +1,142 @@
+\chapter{Question 5: Verification of Stokes' theorem}
+
+\begin{itemize}
+    \item \textbf{Task}: Let $S$ be the part of the cylinder:
+    
+    \begin{equation}
+    	z = 1-x^2,\text{where}~0\le x\le 1,~-2\le y\le 2.
+    \end{equation}
+
+	Based on these conditions, verify Stokes' theorem for the vector field:
+	
+	\begin{equation}
+		\vec{F} = x\,y\,\mathbf{i} + y\,z\,\mathbf{j} + x\,z\,\mathbf{k}.
+	\end{equation}    
+
+    \item \textbf{Solution}: Stokes' theorem is:
+    
+    \begin{equation}
+    	\int_{S} (\nabla \times \vec{F})\cdot \mathrm{d}\vec{a} = \oint_{P} \vec{F}\cdot \mathrm{d}\vec{l}.
+    \end{equation}
+    
+    The solution is split into two parts, part 1 being the evaluation of the surface integral, part 2 of the path integrals.
+    
+    \begin{itemize}
+    	\item \textbf{Part 1: Evaluation of surface integral:}\newline \\
+    	The first step is to calculate the curl of $\vec{F}$ like this:
+    	
+    	\begin{equation}
+    		\nabla \times \vec{F} = (-y)\,\mathbf{i} + (-z)\,\mathbf{j} + (-x)\,\mathbf{k}.
+    	\end{equation}
+    	
+    	The normal vector $\vec{n}$ is again calculated using $\rho = z+x^2-1=0$ via:
+    	
+    	\begin{equation}
+    		\vec{n}=\dfrac{\nabla \rho}{||\nabla \rho||} = \dfrac{2\,x\,\mathbf{i} + 1\,\mathbf{k}}{\sqrt{4\,x^2+1}}
+    	\end{equation}
+    	
+    	The area $\mathrm{d}a$ is evaluated like this:
+    	
+    	\begin{equation}
+    		\mathrm{d}a = \sqrt{1 + \left( \dfrac{\partial\rho}{\partial x}\right) ^2 +  \left( \dfrac{\partial\rho}{\partial y}\right) ^2}\,\mathrm{d}x\,\mathrm{d}y = \sqrt{4\,x^2+1}\,\mathrm{d}x\,\mathrm{d}y.
+    	\end{equation}
+    	
+    	The surface integral becomes:
+    	
+    	\begin{equation}
+    		\int_{S} (\nabla\times\vec{F})\cdot \vec{n}\,\mathrm{d}a = \int_{-2}^{2} \int_{0}^{1} \left(((-y)\,\mathbf{i} + (-z)\,\mathbf{j} + (-x)\,\mathbf{k}) \cdot \dfrac{2\,x\,\mathbf{i} + 1\,\mathbf{k}}{\cancel{\sqrt{4\,x^2+1}}} \, \cancel{\sqrt{4\,x^2+1}}\right)\,\mathrm{d}x\,\mathrm{d}y.
+    	\end{equation}
+    	
+    	The final definite integral therefore is:
+    	
+    	\begin{equation}
+    		\int_{-2}^{2} \int_{0}^{1} (-2\,x\,y-x)\,\mathrm{d}x\,\mathrm{d}y = \int_{-2}^{2} \left(-y-\dfrac{1}{2}\right)\,\mathrm{d}y = -2.
+    	\end{equation}
+    	
+    	
+    	
+    	\item \textbf{Part 2: Evaluation of path integrals:}\newline \\
+    	The closed path integral is split into 4 paths calculated individually, and then summed up. Which path is which can be seen in figure \ref{fig:surf_plot_stokes}. The evaluation was done in counter-clockwise direction when viewed from this side.
+    	
+    	\begin{figure}[h]
+    		\centering
+    		\includegraphics[width = 0.7\linewidth]{img/surf.pdf}
+    		\caption{Visualization of the surface, including paths $P_1$ to $P_4$}
+    		\label{fig:surf_plot_stokes}
+    	\end{figure}
+    	
+    	\textbf{$P_1$:}
+    	\begin{equation}
+    		x = 1,~z=0,~dx=0,~dz=0
+    	\end{equation}
+    	\begin{equation*}
+    		\int_{P_1} \vec{F} \cdot \mathrm{d}\vec{l}= 	\int_{P_1} \vec{F} \cdot
+    		\begin{bmatrix}
+    			\mathrm{d}x\\
+    			\mathrm{d}y\\
+    			\mathrm{d}z
+    		\end{bmatrix}= \int_{-2}^{2} y\,z\,\mathrm{d}y = 0
+    	\end{equation*}
+    	
+    	\textbf{$P_2$:}
+    	\begin{equation}
+    		y = 2,~z=1-x^2,~dy=0,~dz=-2\,x\mathrm{d}x
+    	\end{equation}
+    	\begin{equation*}
+    		\int_{P_2} \vec{F} \cdot \mathrm{d}\vec{l}= 	\int_{P_2} \vec{F} \cdot
+    		\begin{bmatrix}
+    			\mathrm{d}x\\
+    			\mathrm{d}y\\
+    			\mathrm{d}z
+    		\end{bmatrix}= \int_{1}^{0} (2\,x-2\,x^2+2\,x^4)\,\mathrm{d}x = -\dfrac{11}{15}
+    	\end{equation*}
+    	
+    	\textbf{$P_3$:}
+    	\begin{equation}
+    		x = 0,~z=1,~dx=0,~dz=0
+    	\end{equation}
+    	\begin{equation*}
+    		\int_{P_3} \vec{F} \cdot \mathrm{d}\vec{l}= 	\int_{P_3} \vec{F} \cdot
+    		\begin{bmatrix}
+    			\mathrm{d}x\\
+    			\mathrm{d}y\\
+    			\mathrm{d}z
+    		\end{bmatrix}= \int_{2}^{-2} y\,z\,\mathrm{d}y = 2-2 = 0
+    	\end{equation*}
+    	
+    	\textbf{$P_4$:}
+    	\begin{equation}
+    		y = -2,~z=1-x^2,~dy=0,~dz=-2\,x\mathrm{d}x
+    	\end{equation}
+    	\begin{equation*}
+    		\int_{P_4} \vec{F} \cdot \mathrm{d}\vec{l}= 	\int_{P_4} \vec{F} \cdot
+    		\begin{bmatrix}
+    			\mathrm{d}x\\
+    			\mathrm{d}y\\
+    			\mathrm{d}z
+    		\end{bmatrix}= \int_{0}^{1} (-2\,x-2\,x^2+2\,x^4)\,\mathrm{d}x = -\dfrac{19}{15}
+    	\end{equation*}
+    	
+    	The final step is to sum up the path integrals to get the final result:
+    	
+    	\begin{equation}
+    		\begin{split}
+    			\oint_{P} \vec{F} \cdot \mathrm{d}\vec{l}
+    			&= \int_{P_1} \vec{F} \cdot \mathrm{d}\vec{l}
+    			+ \int_{P_2} \vec{F} \cdot \mathrm{d}\vec{l}
+    			+ \int_{P_3} \vec{F} \cdot \mathrm{d}\vec{l}
+    			+ \int_{P_4} \vec{F} \cdot \mathrm{d}\vec{l} \\
+    			&= 0 - \dfrac{11}{15} + 0 - \dfrac{19}{15} = -2
+    		\end{split}
+    	\end{equation}
+    	
+    \end{itemize}
+    
+    It can be observed that both ways yield the same result. Therefore, Stokes' theorem is verified for this example:
+    \begin{equation}
+    	\int_{S} (\nabla \times \vec{F})\cdot \mathrm{d}\vec{a} = \oint_{P} \vec{F}\cdot \mathrm{d}\vec{l} = -2~ \checkmark
+    \end{equation}
+    
+\end{itemize}
+
+
